@@ -1,3 +1,4 @@
+import ExemploFlatList2 from "@/exemplos/ExemploFlatList2";
 import { useState } from "react";
 import {
   Keyboard,
@@ -16,6 +17,7 @@ import ExemploCondicional from "../components/ExemploCondicional";
 import ExemploActivityIndicator from "../exemplos/ExemploActivityIndicator";
 import ExemploButton from "../exemplos/ExemploButton";
 import ExemploFlatList from "../exemplos/ExemploFlatList";
+import ExemploFlatList3 from "../exemplos/ExemploFlatList3";
 import ExemploImage from "../exemplos/ExemploImage";
 import ExemploKeyboardAvoidingView from "../exemplos/ExemploKeyboardAvoidingView";
 import ExemploPressable from "../exemplos/ExemploPressable";
@@ -38,6 +40,8 @@ const EXEMPLOS = [
   { nome: "Switch", Componente: ExemploSwitch },
   { nome: "Image", Componente: ExemploImage },
   { nome: "FlatList", Componente: ExemploFlatList },
+  { nome: "FlatList2", Componente: ExemploFlatList2 },
+  { nome: "FlatList3", Componente: ExemploFlatList3 },
   { nome: "SectionList", Componente: ExemploSectionList },
   { nome: "ActivityIndicator", Componente: ExemploActivityIndicator },
   { nome: "StatusBar", Componente: ExemploStatusBar },

@@ -1,16 +1,18 @@
-//import Controle_quantidade from "@/components/Controle_quantidade";
-//import Exercicio1 from "@/components/Exercicio1";
-//import Exercicio2 from "@/components/Exercicio2";
-//import Exercicio3 from "@/components/Exercicio3";
-//import Exercicio4_2 from "@/components/Exercicio4_2";
-//import Exercicio4_3 from "@/components/Exercicio4_3";
-//import Exercicio4_4 from "@/components/Exercicio4_4";
-//import ExercicioTextInput from "@/components/ExercicioTextInput";
-//import Exercicio4_1 from "@/components/Exercicío4_1";
-//import Produto_quantidade from "@/components/Produto_quantidade";
-//import TelaCadastro from "@/components/TelaCadastro";
-import Atividade1 from "@/components/Atividade1";
-import Atividade2 from "@/components/Atividade2";
+import Controle_quantidade from "@/components/Controle_quantidade";
+import Exercicio1 from "@/components/Exercicio1";
+import Exercicio2 from "@/components/Exercicio2";
+import Exercicio3 from "@/components/Exercicio3";
+import Exercicio4_2 from "@/components/Exercicio4_2";
+import Exercicio4_3 from "@/components/Exercicio4_3";
+import Exercicio4_4 from "@/components/Exercicio4_4";
+import ExercicioTextInput from "@/components/ExercicioTextInput";
+import Exercicio4_1 from "@/components/Exercicío4_1";
+import ListaAlunos from "@/components/ListaAlunos";
+import ListaCompras from "@/components/ListaCompras";
+import Produto_quantidade from "@/components/Produto_quantidade";
+import TelaCadastro from "@/components/TelaCadastro";
+//import Atividade1 from "@/components/Atividade1";
+//import Atividade2 from "@/components/Atividade2";
 
 import { useState } from "react";
 import {
@@ -25,19 +27,21 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 // Cada exemplo tem export default e pode ser importado/instanciado isoladamente.
 const EXERCICIOS = [
-  //{ nome: "Exercício 1", Componente: Exercicio1 },
-  //{ nome: "Exercício 2", Componente: Exercicio2 },
-  //{ nome: "Exercício 3", Componente: Exercicio3 },
-  //{ nome: "Exercício 4_1", Componente: Exercicio4_1 },
-  //{ nome: "Exercício 4_2", Componente: Exercicio4_2 },
-  //{ nome: "Exercício 4_3", Componente: Exercicio4_3 },
-  //{ nome: "Exercício 4_4", Componente: Exercicio4_4 },
-  //{ nome: "Quantidade", Componente: Controle_quantidade },
-  //{ nome: "Produtos", Componente: Produto_quantidade },
-  //{ nome: "TextInput", Componente: ExercicioTextInput },
-  //{ nome: "Cadastro", Componente: TelaCadastro },
-  { nome: "Atividade1", Componente: Atividade1 },
-  { nome: "Atividade2", Componente: Atividade2 },
+  { nome: "Exercício 1", Componente: Exercicio1 },
+  { nome: "Exercício 2", Componente: Exercicio2 },
+  { nome: "Exercício 3", Componente: Exercicio3 },
+  { nome: "Exercício 4_1", Componente: Exercicio4_1 },
+  { nome: "Exercício 4_2", Componente: Exercicio4_2 },
+  { nome: "Exercício 4_3", Componente: Exercicio4_3 },
+  { nome: "Exercício 4_4", Componente: Exercicio4_4 },
+  { nome: "Quantidade", Componente: Controle_quantidade },
+  { nome: "Produtos", Componente: Produto_quantidade },
+  { nome: "TextInput", Componente: ExercicioTextInput },
+  { nome: "Cadastro", Componente: TelaCadastro },
+  { nome: "Lista de Alunos", Componente: ListaAlunos },
+  { nome: "Lista de Compras", Componente: ListaCompras },
+  //{ nome: "Atividade1", Componente: Atividade1 },
+  //{ nome: "Atividade2", Componente: Atividade2 },
 ];
 
 export default function Exercicios() {
