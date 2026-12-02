@@ -1,11 +1,11 @@
 import { useState } from "react";
 import {
-    FlatList,
-    StyleSheet,
-    Text,
-    TextInput,
-    TouchableOpacity,
-    View,
+  FlatList,
+  StyleSheet,
+  Text,
+  TextInput,
+  TouchableOpacity,
+  View,
 } from "react-native";
 
 type Item = {
@@ -30,7 +30,7 @@ export default function ListaCompras() {
     };
 
     setItens((prev) => [...prev, novoItem]);
-    setTexto(""); // limpa o campo
+    setTexto("");
   }
 
   function removerItem(id: string) {
